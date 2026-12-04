@@ -6,11 +6,18 @@
 ## How to use this vault
 You can read the notes on GitHub or download the repository and open the folder as a vault in Obsidian.
 
-1. Open the week. Work through **Study → Concepts → Exercises → Code → Problem set**.
-2. For each concept note, write the **In my words** section yourself. The seed definition is a crutch; delete it once you've replaced it.
-3. Don't move on until you can answer the **Checkpoint** questions out loud without notes.
-4. Close the week with the [Weekly Review](Weekly%20Review.md) template, then draft that week's post in `Posts/` with the [Substack Post](Substack%20Post.md) template.
-5. When a week's **Lesson with Claude** section comes up, open [Claude Lessons](Claude%20Lessons.md) and paste that lesson's prompt into a new chat.
+**The point of each week is the concept pages.** Every week names a few concept notes at the top. You leave the week having rewritten each one in your own words, with your own example. Those pages are what you keep, and they're what this site is made of.
+
+1. Open the week and work its checklist **top to bottom**. Every week has the same five parts:
+   1. **Intuition:** a visual source first (3Blue1Brown, Interactive Linear Algebra, Seeing Theory, Chris Olah), drafting your pages as you go.
+   2. **First practice:** exercises and a problem set straight away, before the heavy sources. Skip and mark anything you haven't met yet.
+   3. **Lectures and textbook:** Strang, MML, MacKay and the papers. They're written for people who've seen the ideas once, which by now you have. Use them to sharpen your pages, then finish the problems you skipped.
+   4. **Code.**
+   5. **Lock it in:** explain your pages back to Claude, finish them, answer the checkpoint, write the review.
+2. Whenever a step says **→ page**, open that concept page and add to it before moving on. The seed definition is a crutch; delete it once you've replaced it.
+3. Don't move on until your pages can answer the **Checkpoint** questions, and then you can answer them out loud without notes.
+4. Close the week with the [Weekly Review](Weekly%20Review.md) template (every problem-set miss goes in it), then draft that week's post in `Posts/` with the [Substack Post](Substack%20Post.md) template.
+5. When a **Lesson with Claude** step comes up, open [Claude Lessons](Claude%20Lessons.md) and paste that lesson's prompt into a new chat.
 6. Set a concept note's `status` to `in-progress` or `done` as you go. Graph view will show you how the ideas connect.
 
 ## Schedule

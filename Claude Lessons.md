@@ -8,7 +8,7 @@ type: system
 Five lessons that run alongside the course. The course builds the machinery; these build the geometric intuition underneath it, using navigation and chart projections as the bridge: **comparing two models is a reprojection problem.**
 
 ## How it works
-1. Each week note has a **Lesson with Claude** section that tells you when a lesson is due.
+1. Each lesson appears as a step in a week's checklist, at the point where it's due.
 2. When you hit it, copy the prompt below into a new Claude chat. Each prompt stands on its own, so the chat doesn't need any history.
 3. Every lesson ends with one check question and one small exercise. Write your answer into the linked concept note's **In my words** section.
 4. Tick the lesson off here. Fold anything that surprised you into that week's Weekly Review and Substack draft.
@@ -32,6 +32,14 @@ Lessons are tied to progress, not dates. If a week runs long, the lesson waits.
 - [ ] Lesson 5
 
 ---
+
+## Explain it back
+Every week ends with this. Paste it into a new chat with your concept pages' **In my words** sections.
+```
+I'm learning this material for the first time. Below are my own definitions of a few concepts. Don't rewrite them. Ask me one question at a time that tests whether I really understand each one, starting easy. If I get something wrong, give me a small concrete example and let me try again. At the end, tell me the one thing in each definition I should fix.
+
+[paste your "In my words" sections]
+```
 
 ## Prompts
 

@@ -1,15 +1,30 @@
 # Resources
 
+Each week starts with the **first-contact** sources (visual, written for beginners) and moves on to the **go-deeper** sources (lectures and textbooks that assume you've seen the idea once).
+
 ## Linear algebra
+First contact:
 - **3Blue1Brown, Essence of Linear Algebra.** Build intuition first. https://www.3blue1brown.com/topics/linear-algebra
+- **Margalit & Rabinoff, Interactive Linear Algebra.** Free Georgia Tech textbook with short sections and diagrams you can drag. Weeks 1–4. https://textbooks.math.gatech.edu/ila/
+- **David Austin, We Recommend a Singular Value Decomposition.** Short AMS feature column on SVD. Week 5. https://www.ams.org/publicoutreach/feature-column/fcarc-svd
+- **Setosa, Principal Component Analysis Explained Visually.** Interactive. Week 5. https://setosa.io/ev/principal-component-analysis/
+
+Go deeper:
 - **Gilbert Strang, MIT 18.06 (Spring 2010).** The main lecture course. https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
 - **Strang, MIT 18.065, Linear Algebra and Learning from Data.** Optional, ML-flavored follow-on. https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/
 - **Deisenroth, Faisal & Ong, Mathematics for Machine Learning (MML).** Free PDF; the course's reference text. https://mml-book.github.io/
 
 ## Probability and information theory
+First contact:
+- **Seeing Theory (Brown University).** Interactive probability. Week 7. https://seeing-theory.brown.edu/
+- **3Blue1Brown** on [Bayes' theorem](https://www.3blue1brown.com/lessons/bayes-theorem) and [the Central Limit Theorem](https://www.3blue1brown.com/lessons/clt). Week 7.
+- **Chris Olah, Visual Information Theory.** Weeks 8–9. https://colah.github.io/posts/2015-09-Visual-Information/
+- **Lilian Weng, Contrastive Representation Learning.** Week 9. https://lilianweng.github.io/posts/2021-05-31-contrastive/
+- **PRH project page.** Week 10. https://phillipi.github.io/prh/
+
+Go deeper:
 - **MML ch. 6** for probability.
 - **Blitzstein & Hwang, Introduction to Probability.** Free; use to fill gaps. https://projects.iq.harvard.edu/stat110
-- **Chris Olah, Visual Information Theory.** https://colah.github.io/posts/2015-09-Visual-Information/
 - **David MacKay, Information Theory, Inference, and Learning Algorithms.** Free PDF. https://www.inference.org.uk/itila/
 - **Cover & Thomas, Elements of Information Theory.** Optional, the standard graduate text.
 

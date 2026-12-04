@@ -6,32 +6,32 @@ status: not-started
 
 ← [Week 07](Week%2007.md) | [00 Start Here](README.md) | [Week 09](Week%2009.md) →
 
-## Study (~5 hrs)
-- [ ] Chris Olah, *Visual Information Theory* (colah.github.io)
-- [ ] MacKay, *Information Theory, Inference, and Learning Algorithms* (free PDF), ch. 2
+> **By the end of this week:** three concept pages, written in your own words.
+> [Entropy](Entropy.md) · [Cross-Entropy](Cross-Entropy.md) · [KL Divergence](KL%20Divergence.md)
+
+**Work top to bottom.** Whenever a step says *→ page*, open that concept page and add to it before moving on.
+
+## 1. Intuition (~2 hrs)
+- [ ] Read Chris Olah, [Visual Information Theory](https://colah.github.io/posts/2015-09-Visual-Information/), up to and including "Calculating Entropy" → draft [Entropy](Entropy.md)
+- [ ] Read the "Cross-Entropy" section (KL divergence is introduced inside it) → draft [Cross-Entropy](Cross-Entropy.md) and [KL Divergence](KL%20Divergence.md)
+
+## 2. First practice (~2 hrs)
+- [ ] By hand: compute the entropy of a fair die, a loaded die, and a coin.
+- [ ] By hand: show that cross-entropy = entropy + KL. Why is KL never negative?
+- [ ] [MacKay](<http://www.inference.org.uk/itprnn/book.pdf>) ch. 2 exercises. Many have worked solutions at the end of the chapter. Skip and mark anything you haven't met yet.
+
+## 3. Textbook (~3 hrs)
+- [ ] MacKay, *Information Theory, Inference, and Learning Algorithms*, ch. 2 → page. Then go back to the exercises you skipped.
+- [ ] [MacKay](<http://www.inference.org.uk/itprnn/book.pdf>) ch. 4 exercises (the first ten) (source coding, entropy as compression)
 - [ ] Optional: Cover & Thomas, *Elements of Information Theory*, ch. 2
 
-## Concepts to write up (~1 hr)
-- [ ] [Entropy](Entropy.md)
-- [ ] [Cross-Entropy](Cross-Entropy.md)
-- [ ] [KL Divergence](KL%20Divergence.md)
+## 4. Code (~1.5 hrs)
+- [ ] Get next-token logits from GPT-2 (Hugging Face) for one sentence, softmax them, compute the entropy at each position and the cross-entropy loss. Confirm it matches the model's reported loss. Save it in `Code/week08/`. → [Cross-Entropy](Cross-Entropy.md)
 
-## Exercises (~1 hr)
-- [ ] Compute the entropy of a fair die, a loaded die, and a coin.
-- [ ] Show that cross-entropy = entropy + KL. Why is KL never negative?
-
-## Code (~1 hr)
-- [ ] Get next-token logits from GPT-2 (Hugging Face) for one sentence, softmax them, compute the entropy at each position and the cross-entropy loss. Confirm it matches the model's reported loss.
-  Save it in `Code/week08/`.
-
-## Problem set: grind (~2 hrs)
-Work on paper first, then check the solutions. Write every miss in the Weekly Review.
-- [ ] [MacKay](<http://www.inference.org.uk/itprnn/book.pdf>) ch. 2 exercises. Many have worked solutions at the end of the chapter
-- [ ] [MacKay](<http://www.inference.org.uk/itprnn/book.pdf>) ch. 4 exercises (the first ten) (source coding, entropy as compression)
-
-## Checkpoint: answer without notes before moving on
-- [ ] Why does minimizing cross-entropy make a model match the data distribution?
-- [ ] Why isn't KL symmetric, and when does that matter?
-
-## Review
-Use the **Weekly Review** template here when the week is done.
+## 5. Lock it in (~1.5 hrs)
+- [ ] **Explain it back** with the [explain-back prompt](Claude%20Lessons.md#explain-it-back). Fix what you couldn't answer.
+- [ ] **Finish your pages.** Own definition, worked example, links, `status: done`.
+- [ ] **Checkpoint.** Answer from your pages, then out loud without them:
+  - Why does minimizing cross-entropy make a model match the data distribution?
+  - Why isn't KL symmetric, and when does that matter?
+- [ ] **Review.** Fill in the [Weekly Review](Weekly%20Review.md) template here. Write every problem-set miss in it.
