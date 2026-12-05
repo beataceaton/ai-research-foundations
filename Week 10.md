@@ -26,7 +26,7 @@ status: not-started
 ## 4. Code (~2 hrs)
 - [ ] Take ~500 image–caption pairs. Embed the images with an open vision model and the captions with an open language model. Compute mutual-kNN alignment and your Week 6 CKA. Then try a bigger language model and see whether alignment goes up. Save it in `Code/week10/`.
 - [ ] [Lesson with Claude 5: Capstone debrief](Claude%20Lessons.md#lesson-5-capstone-debrief)
-- [ ] *Optional side project:* [Yacht Recogniser, Milestone 6](Yacht%20Project.md#milestone-6): make it usable
+- [ ] *Optional side project:* [Computer Vision Project, Milestone 6](Computer%20Vision%20Project.md#milestone-6): make it usable
 
 ## 5. Lock it in (~1.5 hrs)
 - [ ] Write a one-page summary of PRH in your own words, linking every concept page it uses.

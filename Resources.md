@@ -40,7 +40,7 @@ Go deeper:
 - Radovanović, Nanopoulos & Ivanović, 2010. *Hubs in Space: Popular Nearest Neighbors in High-Dimensional Data.* JMLR 11. On hubness.
 
 ## Side project
-For the [Yacht Recogniser](Yacht%20Project.md):
+For the [Computer Vision Project](Computer%20Vision%20Project.md):
 - **fast.ai, Practical Deep Learning for Coders.** Free, code-first; the hands-on complement to this course. https://course.fast.ai/
 - **open_clip** (CLIP models): https://github.com/mlfoundations/open_clip
 - **DINOv2** (vision embeddings): https://huggingface.co/docs/transformers/model_doc/dinov2

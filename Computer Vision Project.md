@@ -2,7 +2,7 @@
 type: project
 status: not-started
 ---
-# Side Project: Yacht Recogniser
+# Computer Vision Project
 
 ← [00 Start Here](README.md)
 

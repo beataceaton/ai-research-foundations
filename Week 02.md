@@ -32,7 +32,7 @@ status: not-started
 
 ## 4. Code (~1 hr)
 - [ ] Use `np.linalg.matrix_rank` on random matrices, then on X @ Xᵀ for a tall thin X. Explain the result. Save it in `Code/week02/`. → add it to [Rank](Rank.md)
-- [ ] *Optional side project:* [Yacht Recogniser, Milestone 0](Yacht%20Project.md#milestone-0): build the dataset. If you want the hands-on skills first, start fast.ai lessons 1–2 too.
+- [ ] *Optional side project:* [Computer Vision Project, Milestone 0](Computer%20Vision%20Project.md#milestone-0): build the dataset. If you want the hands-on skills first, start fast.ai lessons 1–2 too.
 
 ## 5. Lock it in (~1.5 hrs)
 - [ ] **Explain it back** with the [explain-back prompt](Claude%20Lessons.md#explain-it-back). Fix what you couldn't answer.

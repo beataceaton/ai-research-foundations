@@ -28,7 +28,7 @@ status: not-started
 
 ## 4. Code (~1 hr)
 - [ ] Implement linear CKA in numpy from the paper's formula. Check: CKA(X, X) = 1, and CKA(X, XR) = 1 for a random orthogonal R. Save it in `Code/week06/`. → [CKA](CKA.md)
-- [ ] *Optional side project:* [Yacht Recogniser, Milestone 3](Yacht%20Project.md#milestone-3): compare CLIP and DINOv2, with your CKA
+- [ ] *Optional side project:* [Computer Vision Project, Milestone 3](Computer%20Vision%20Project.md#milestone-3): compare CLIP and DINOv2, with your CKA
 
 ## 5. Lock it in (~2.5 hrs)
 - [ ] **Explain it back** with the [explain-back prompt](Claude%20Lessons.md#explain-it-back). Fix what you couldn't answer.
