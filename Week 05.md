@@ -31,6 +31,7 @@ status: not-started
 ## 4. Code (~1.5 hrs)
 - [ ] Compress a grayscale image with truncated SVD at several ranks. Then run PCA on your embeddings and plot them in 2D. Save it in `Code/week05/`. → pages
 - [ ] [Lesson with Claude 3: Reprojecting one survey onto another](Claude%20Lessons.md#lesson-3-reprojecting-one-survey-onto-another). Do the rotation-recovery exercise in [Orthogonal Procrustes](Orthogonal%20Procrustes.md) and save it in `Code/week05/`. → draft [Orthogonal Procrustes](Orthogonal%20Procrustes.md)
+- [ ] *Optional side project:* [Yacht Recogniser, Milestone 2](Yacht%20Project.md#milestone-2): look inside your yacht embeddings with PCA
 
 ## 5. Lock it in (~1.5 hrs)
 - [ ] **Explain it back** with the [explain-back prompt](Claude%20Lessons.md#explain-it-back). Fix what you couldn't answer.

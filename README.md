@@ -49,4 +49,6 @@ graph LR
   I --> J
 ```
 
+**Optional side project:** [Yacht Recogniser](Yacht%20Project.md), a photo-to-yacht-name tool built in seven small milestones alongside the weeks. Each milestone uses what that week just taught.
+
 See [Resources](Resources.md) for every book and lecture link, and [Claude Lessons](Claude%20Lessons.md) for the five intuition lessons that run alongside the course.

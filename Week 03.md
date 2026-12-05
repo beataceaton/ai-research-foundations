@@ -32,6 +32,7 @@ status: not-started
 ## 4. Code (~1.5 hrs)
 - [ ] Take 20 sentence embeddings from any small open model (e.g. `sentence-transformers/all-MiniLM-L6-v2`), compute the cosine similarity matrix, and plot it as a heatmap. Save it in `Code/week03/`. → [Cosine Similarity](Cosine%20Similarity.md)
 - [ ] [Lesson with Claude 2: High dimensions are strange](Claude%20Lessons.md#lesson-2-high-dimensions-are-strange). Do the angle-histogram experiment in [High-Dimensional Geometry](High-Dimensional%20Geometry.md) and save it in `Code/week03/`. → draft [High-Dimensional Geometry](High-Dimensional%20Geometry.md)
+- [ ] *Optional side project:* [Yacht Recogniser, Milestone 1](Yacht%20Project.md#milestone-1): first matcher with CLIP and cosine similarity
 
 ## 5. Lock it in (~2 hrs)
 - [ ] **Explain it back** with the [explain-back prompt](Claude%20Lessons.md#explain-it-back). Fix what you couldn't answer.

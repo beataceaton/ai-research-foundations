@@ -27,6 +27,7 @@ status: not-started
 
 ## 4. Code (~1.5 hrs)
 - [ ] Get next-token logits from GPT-2 (Hugging Face) for one sentence, softmax them, compute the entropy at each position and the cross-entropy loss. Confirm it matches the model's reported loss. Save it in `Code/week08/`. → [Cross-Entropy](Cross-Entropy.md)
+- [ ] *Optional side project:* [Yacht Recogniser, Milestone 4](Yacht%20Project.md#milestone-4): confidence, an "unknown yacht" answer, and reading the name
 
 ## 5. Lock it in (~1.5 hrs)
 - [ ] **Explain it back** with the [explain-back prompt](Claude%20Lessons.md#explain-it-back). Fix what you couldn't answer.

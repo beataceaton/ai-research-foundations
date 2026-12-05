@@ -28,6 +28,7 @@ status: not-started
 
 ## 4. Code (~1 hr)
 - [ ] Implement the InfoNCE loss in numpy for a batch of paired vectors. Watch it drop as you make the pairs more aligned. Save it in `Code/week09/`. → [InfoNCE](InfoNCE.md)
+- [ ] *Optional side project:* [Yacht Recogniser, Milestone 5](Yacht%20Project.md#milestone-5): fine-tune on yachts with your InfoNCE loss
 
 ## 5. Lock it in (~1.5 hrs)
 - [ ] **Explain it back** with the [explain-back prompt](Claude%20Lessons.md#explain-it-back). Fix what you couldn't answer.

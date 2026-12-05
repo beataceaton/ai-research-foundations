@@ -39,5 +39,13 @@ Go deeper:
 - Schönemann, 1966. *A generalized solution of the orthogonal Procrustes problem.* Psychometrika 31(1). The original derivation.
 - Radovanović, Nanopoulos & Ivanović, 2010. *Hubs in Space: Popular Nearest Neighbors in High-Dimensional Data.* JMLR 11. On hubness.
 
+## Side project
+For the [Yacht Recogniser](Yacht%20Project.md):
+- **fast.ai, Practical Deep Learning for Coders.** Free, code-first; the hands-on complement to this course. https://course.fast.ai/
+- **open_clip** (CLIP models): https://github.com/mlfoundations/open_clip
+- **DINOv2** (vision embeddings): https://huggingface.co/docs/transformers/model_doc/dinov2
+- **FAISS** (nearest-neighbour search): https://github.com/facebookresearch/faiss
+- **EasyOCR** (reading names in photos): https://github.com/JaidedAI/EasyOCR
+
 ## After this course
 Karpathy's *Neural Networks: Zero to Hero* (build a transformer), then the representation-learning and interpretability reading.
