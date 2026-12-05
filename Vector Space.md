@@ -5,16 +5,15 @@ status: not-started
 ---
 # Vector Space
 
-> **Seed definition:** A set of objects you can add together and scale by numbers, closed under both operations. Embeddings live in one.
-
-## In my words
-<!-- Rewrite the definition yourself once you've studied it. Delete the seed when you can. -->
+ a vector space is a set that contains all linear combinations for the vectors contained by it.
 
 ## Why it matters for AI research
 Every model representation is a point in a high-dimensional vector space. PRH is a claim about how points in different models' spaces relate.
 
 ## Worked example / code
-<!-- A small numpy example or hand calculation. -->
+
+- **y = 2x is a vector space.** Adding or scaling points on it keeps you on it.
+- **y = 2x + 1 is not.** (0, 1) + (1, 3) = (1, 4) falls off the line, and the zero vector isn't on it at all.
 
 ## Related
 - [Linear Combination and Span](Linear%20Combination%20and%20Span.md)
